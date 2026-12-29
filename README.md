@@ -1,1 +1,4 @@
-Sends old notjinon.github.io links to https://notjinon.net. GitHub does it from `CNAME`; the pages are a backup.
+# notjinon.github.io
+
+Moved to https://notjinon.net. This repo only forwards old links: GitHub Pages
+does it from `CNAME`, and the two pages are a backup.
